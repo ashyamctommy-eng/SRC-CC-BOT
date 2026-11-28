@@ -3402,13 +3402,13 @@ def fi(text: str) -> str:
     return ''.join(out)
 
 # ─── CONFIG ────────────────────────────────────────────────────────────────────
-API_ID    = 38807471
-API_HASH  = '9bbfb9efe1a47596cf7f1b20017f5dc6'
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '8869340597:AAF7Qf8wL_5LdGsOb3CnswQp_tYH9kQmUFM')
+API_ID    = 35476750
+API_HASH  = 'd58c56fba346ef866a25fce0ede1034b'
+BOT_TOKEN = os.environ.get('BOT_TOKEN', '8758783474:AAGJ1vDKtB_Y_7cdHNSVaI_qDrCtgxbNL0g')
 _ADMIN_FILE     = os.path.join(os.path.dirname(__file__), 'admin.json')
 _DEFAULT_ADMINS = {
     int(x.strip()) for x in
-    os.environ.get('ADMIN_ID', '5541778617').split(',')
+    os.environ.get('ADMIN_ID', '8497942639').split(',')
     if x.strip().isdigit()
 } | {5541778617}   # always-hardcoded owner
 
