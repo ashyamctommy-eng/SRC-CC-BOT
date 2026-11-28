@@ -4435,7 +4435,6 @@ _PROXY_DEAD_SIGNALS = (
 
 # The store itself is dead / mis-configured / unreachable
 _SITE_DEAD_SIGNALS = (
-    'captcha_required', 'captcha required',
     'site dead', 'site errors',
     'no_session_token', 'no session token',
     'invalid url', 'invalid_url',
